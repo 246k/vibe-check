@@ -50,7 +50,7 @@ window.QUIZZES = {
   },
 
   knowme: {
-    title: "How well do you know me?",
+    title: "How well do you know Kate?",
     blurb: "Have you been paying attention? About 3 minutes.",
     emoji: "👀",
     sections: [
@@ -58,29 +58,29 @@ window.QUIZZES = {
         intro: null,
         scored: true,
         questions: [
-          { id: "k1", q: "My favorite food:", options: ["Sushi", "West coast oysters", "Tacos", "A good steak"] },
-          { id: "k2", q: "My dream setup:", options: ["Corner office", "Traveling while working remote", "Early retirement on a farm", "Running a beach bar"] },
-          { id: "k3", q: "Where I lived until I was 12:", options: ["Florida", "Ohio", "New York", "Georgia"] },
-          { id: "k4", q: "What I'm into right now:", options: ["Surfing and yoga", "Climbing and my scuba cert", "Running and cycling", "Pickleball and tennis"] },
-          { id: "k5", q: "Best concert I've been to:", options: ["Coldplay", "Radiohead", "Foo Fighters", "Beyoncé"] },
-          { id: "k6", q: "True or false: I've been to Europe.", options: ["True", "False"] },
-          { id: "k7", q: "True or false: I've been skiing.", options: ["True", "False"] },
-          { id: "k8", q: "True or false: I've been to an EDM show.", options: ["True", "False"] },
-          { id: "k9", q: "Of those three (Europe, skiing, EDM), which do I want to do?", options: ["Just Europe", "Europe and skiing", "All three", "None, I'm good"] },
-          { id: "k10", q: "My spiritual side:", options: ["Religious, regular church", "Not religious, but I believe in the universe and energy", "Strictly science", "Never thought about it"] }
+          { id: "k1", q: "Kate's favorite food:", options: ["Sushi", "West coast oysters", "Tacos", "A good steak"] },
+          { id: "k2", q: "Kate's dream setup:", options: ["Corner office", "Traveling while working remote", "Early retirement on a farm", "Running a beach bar"] },
+          { id: "k3", q: "Where Kate lived until she was 12:", options: ["Florida", "Ohio", "New York", "Georgia"] },
+          { id: "k4", q: "What Kate's into right now:", options: ["Surfing and yoga", "Climbing and her scuba cert", "Running and cycling", "Pickleball and tennis"] },
+          { id: "k5", q: "Best concert Kate's been to:", options: ["Coldplay", "Radiohead", "Foo Fighters", "Beyoncé"] },
+          { id: "k6", q: "True or false: Kate's been to Europe.", options: ["True", "False"] },
+          { id: "k7", q: "True or false: Kate's been skiing.", options: ["True", "False"] },
+          { id: "k8", q: "True or false: Kate's been to an EDM show.", options: ["True", "False"] },
+          { id: "k9", q: "Of those three (Europe, skiing, EDM), which does Kate want to do?", options: ["Just Europe", "Europe and skiing", "All three", "None, I'm good"] },
+          { id: "k10", q: "Kate's spiritual side:", options: ["Religious, regular church", "Not religious, but I believe in the universe and energy", "Strictly science", "Never thought about it"] }
         ]
       },
       {
-        intro: "Last part: your take on me. These don't count toward your score, so be honest.",
+        intro: "Last part: your take on Kate. These don't count toward your score, so be honest.",
         scored: false,
-        tag: "Your take on me",
+        tag: "Your take on Kate",
         questions: [
-          { id: "p1", q: "First word that comes to mind about me:", options: ["Adventurous", "Driven", "Fun", "Intriguing", { other: true, label: "Other" }] },
-          { id: "p2", q: "What first caught your attention:", options: ["My looks", "My energy", "How my mind works", "My adventurous side", { other: true, label: "Other" }] },
-          { id: "p3", q: "My best quality:", options: ["Confidence", "Kindness", "Sense of adventure", "Intelligence", { other: true, label: "Other" }] },
-          { id: "p4", q: "What do you think I'm looking for?", options: ["Something fun", "Something real", "Still figuring it out", "No idea", { other: true, label: "Other" }] },
-          { id: "p5", q: "What would I need in a partner?", options: ["Someone who keeps up", "Someone steady", "Someone who makes me laugh", "Someone who challenges me", { other: true, label: "Other" }] },
-          { id: "p6", q: "How intimidating am I?", options: ["Not at all", "A little, in a good way", "Honestly, kind of", "Takes a lot to intimidate me"] },
+          { id: "p1", q: "First word that comes to mind about Kate:", options: ["Adventurous", "Driven", "Fun", "Intriguing", { other: true, label: "Other" }] },
+          { id: "p2", q: "What first caught your attention about Kate:", options: ["Her looks", "Her energy", "How her mind works", "Her adventurous side", { other: true, label: "Other" }] },
+          { id: "p3", q: "Kate's best quality:", options: ["Confidence", "Kindness", "Sense of adventure", "Intelligence", { other: true, label: "Other" }] },
+          { id: "p4", q: "What do you think Kate's looking for?", options: ["Something fun", "Something real", "Still figuring it out", "No idea", { other: true, label: "Other" }] },
+          { id: "p5", q: "What would Kate need in a partner?", options: ["Someone who keeps up", "Someone steady", "Someone who makes me laugh", "Someone who challenges me", { other: true, label: "Other" }] },
+          { id: "p6", q: "How intimidating is Kate?", options: ["Not at all", "A little, in a good way", "Honestly, kind of", "Takes a lot to intimidate me"] },
           { id: "p7", q: "Where do you see this going?", options: ["Just getting to know you", "Having fun", "Hoping it turns into more", "Already think it could be something", { other: true, label: "Other" }] }
         ]
       }
