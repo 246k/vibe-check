@@ -6,7 +6,7 @@ window.QUIZZES = {
   compat: {
     title: "Compatibility",
     blurb: "Lifestyle, values and a little flirting. About 5 minutes.",
-    emoji: "🌊",
+    emoji: "💞",
     sections: [
       {
         intro: null,
@@ -52,7 +52,7 @@ window.QUIZZES = {
   knowme: {
     title: "How well do you know Kate?",
     blurb: "Have you been paying attention? About 3 minutes.",
-    emoji: "👀",
+    emoji: "🔮",
     sections: [
       {
         intro: null,

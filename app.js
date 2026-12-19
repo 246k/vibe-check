@@ -70,7 +70,7 @@
 
     app.innerHTML =
       '<section class="screen">' +
-        "<h1>Vibe <em>check</em></h1>" +
+        "<h1>Vibe <span class=\"accent\">check</span> <span class=\"spark\">✨</span></h1>" +
         '<p class="lede">A few questions so I can get to know you. No sign-in, and only your own score shows at the end.</p>' +
         '<label class="field-label" for="name">Your name</label>' +
         '<input id="name" type="text" autocomplete="given-name" maxlength="60" placeholder="First name is fine" value="' + esc(state.name) + '">' +
@@ -126,7 +126,7 @@
       app.innerHTML =
         '<section class="screen">' + topbar(state.index) +
           '<div class="screen interlude">' +
-            '<div class="big" aria-hidden="true">✨</div>' +
+            '<div class="big" aria-hidden="true">💌</div>' +
             "<h2>" + esc(step.text) + "</h2>" +
           "</div>" +
           '<button class="btn" id="next" type="button">Keep going</button>' +
@@ -220,7 +220,7 @@
         (errMsg
           ? '<h2>Hmm, that didn\'t send.</h2><p class="error">' + esc(errMsg) + '</p><div style="height:20px"></div>' +
             '<button class="btn coral" id="retry" type="button">Try again</button>'
-          : '<div class="spinner" aria-hidden="true"></div><h2>Adding it up…</h2>') +
+          : '<div class="spinner" aria-hidden="true">💗</div><h2>Adding it up…</h2>') +
       "</section>";
     if (errMsg) {
       document.getElementById("retry").addEventListener("click", function () { renderSubmitting(); });
@@ -291,9 +291,9 @@
     app.innerHTML =
       '<section class="screen result">' +
         '<div class="score-ring">' +
-          '<svg viewBox="0 0 200 200" aria-hidden="true">' +
-            '<circle cx="100" cy="100" r="' + r + '" fill="none" stroke="#e6dccf" stroke-width="14"/>' +
-            '<circle id="arc" cx="100" cy="100" r="' + r + '" fill="none" stroke="#e8735a" stroke-width="14" stroke-linecap="round" stroke-dasharray="' + c + '" stroke-dashoffset="' + c + '" style="transition: stroke-dashoffset 1.2s ease"/>' +
+          '<svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fa5"/><stop offset="1" stop-color="#b79cff"/></linearGradient></defs>' +
+            '<circle cx="100" cy="100" r="' + r + '" fill="none" stroke="#ffffff" stroke-width="16"/>' +
+            '<circle id="arc" cx="100" cy="100" r="' + r + '" fill="none" stroke="url(#g)" stroke-width="16" stroke-linecap="round" stroke-dasharray="' + c + '" stroke-dashoffset="' + c + '" style="transition: stroke-dashoffset 1.2s ease"/>' +
           "</svg>" +
           '<div class="num"><span id="num">0</span><small>%</small></div>' +
         "</div>" +
@@ -305,6 +305,7 @@
           : "") +
       "</section>";
 
+    burst(score);
     requestAnimationFrame(function () {
       setTimeout(function () {
         document.getElementById("arc").style.strokeDashoffset = c * (1 - score / 100);
@@ -332,6 +333,45 @@
     }
   }
 
+  function reduced() {
+    return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function floaties() {
+    var el = document.getElementById("floaties");
+    if (!el || reduced()) return;
+    var icons = ["💗", "✨", "🫧", "💕", "⭐", "🌸"];
+    for (var i = 0; i < 12; i++) {
+      var s = document.createElement("span");
+      s.textContent = icons[i % icons.length];
+      s.style.left = Math.round(Math.random() * 95) + "%";
+      s.style.fontSize = (14 + Math.random() * 16) + "px";
+      s.style.animationDuration = (14 + Math.random() * 14) + "s";
+      s.style.animationDelay = (-Math.random() * 25) + "s";
+      el.appendChild(s);
+    }
+  }
+
+  function burst(score) {
+    if (reduced()) return;
+    var wrap = document.createElement("div");
+    wrap.className = "burst";
+    var icons = score >= 60 ? ["💗", "💕", "✨", "💖", "🌸"] : ["✨", "🫧", "⭐"];
+    for (var i = 0; i < 36; i++) {
+      var s = document.createElement("span");
+      s.textContent = icons[i % icons.length];
+      s.style.left = Math.round(Math.random() * 100) + "%";
+      s.style.fontSize = (16 + Math.random() * 18) + "px";
+      s.style.animationDuration = (2.2 + Math.random() * 2) + "s";
+      s.style.animationDelay = (Math.random() * 0.8) + "s";
+      s.style.setProperty("--r", Math.round(Math.random() * 360 - 180) + "deg");
+      wrap.appendChild(s);
+    }
+    document.body.appendChild(wrap);
+    setTimeout(function () { wrap.remove(); }, 5000);
+  }
+
+  floaties();
   state.name = store("vc_name") || "";
   renderWelcome();
 })();
