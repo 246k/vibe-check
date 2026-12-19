@@ -66,8 +66,8 @@ window.QUIZZES = {
           { id: "k6", q: "True or false: Kate's been to Europe.", options: ["True", "False"] },
           { id: "k7", q: "True or false: Kate's been skiing.", options: ["True", "False"] },
           { id: "k8", q: "True or false: Kate's been to an EDM show.", options: ["True", "False"] },
-          { id: "k9", q: "Of those three (Europe, skiing, EDM), which does Kate want to do?", options: ["Just Europe", "Europe and skiing", "All three", "None, I'm good"] },
-          { id: "k10", q: "Kate's spiritual side:", options: ["Religious, regular church", "Not religious, but I believe in the universe and energy", "Strictly science", "Never thought about it"] }
+          { id: "k9", q: "Of those three (Europe, skiing, EDM), which does Kate want to do?", options: ["Just Europe", "Europe and skiing", "All three", "None, she's good"] },
+          { id: "k10", q: "Kate's spiritual side:", options: ["Religious, regular church", "Not religious, but believes in the universe and energy", "Strictly science", "Never thought about it"] }
         ]
       },
       {
@@ -79,7 +79,7 @@ window.QUIZZES = {
           { id: "p2", q: "What first caught your attention about Kate:", options: ["Her looks", "Her energy", "How her mind works", "Her adventurous side", { other: true, label: "Other" }] },
           { id: "p3", q: "Kate's best quality:", options: ["Confidence", "Kindness", "Sense of adventure", "Intelligence", { other: true, label: "Other" }] },
           { id: "p4", q: "What do you think Kate's looking for?", options: ["Something fun", "Something real", "Still figuring it out", "No idea", { other: true, label: "Other" }] },
-          { id: "p5", q: "What would Kate need in a partner?", options: ["Someone who keeps up", "Someone steady", "Someone who makes me laugh", "Someone who challenges me", { other: true, label: "Other" }] },
+          { id: "p5", q: "What would Kate need in a partner?", options: ["Someone who keeps up", "Someone steady", "Someone who makes her laugh", "Someone who challenges her", { other: true, label: "Other" }] },
           { id: "p6", q: "How intimidating is Kate?", options: ["Not at all", "A little, in a good way", "Honestly, kind of", "Takes a lot to intimidate me"] },
           { id: "p7", q: "Where do you see this going?", options: ["Just getting to know you", "Having fun", "Hoping it turns into more", "Already think it could be something", { other: true, label: "Other" }] }
         ]
